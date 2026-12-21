@@ -44,7 +44,7 @@
     "node-html-markdown": "^2.0.0",
     "ollama-ai-provider-v2": "^4.0.1",
     "openid-client": "^6.8.1",
-    "papaparse": "^5.5.3",
+    "papaparse": "^5.7.1",
     "pdf-parse": "^2.4.5",
     "posthog-node": "^4.18.0",
     "qrcode": "^1.5.4",
