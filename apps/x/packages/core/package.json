@@ -34,7 +34,7 @@
     "baileys": "7.0.0-rc14",
     "chokidar": "^4.0.3",
     "cors": "^2.8.6",
-    "cron-parser": "^5.5.0",
+    "cron-parser": "^5.10.1",
     "express": "^5.2.1",
     "glob": "^13.0.0",
     "google-auth-library": "^10.5.0",
